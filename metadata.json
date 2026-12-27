@@ -1,0 +1,6 @@
+{
+  "name": "ClipPulse",
+  "description": "Fast video and audio downloader for YouTube, TikTok (no watermark), and Facebook with instant thumbnails, resolution & MB size selector, folder picker, and animated neon progress bar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
